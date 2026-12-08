@@ -1,3 +1,5 @@
+![GridGuide — A little clarity. A better plan. Illustrated fictional power network and restoration paths.](docs/media/social-preview/gridguide-social-preview.jpg)
+
 <div align="center">
 
 # GridGuide
@@ -387,7 +389,7 @@ A separate [evidence-first opportunity audit](docs/research/ml-opportunity/REPOR
 [Original opportunity study](https://github.com/its-spark-dev/GridGuide/issues/22) ·
 [Research roadmap for v1.2.0](docs/releases/v1.2.0-research-roadmap.md)
 
-The prospective **v1.2.0 ML Research Edition** is intended as a documentation/reproducibility milestone for completed research, separate from the **v1.1.0 stable product** and its unchanged downloads. It does **not** announce a released v1.2.0 package or promise any future model improvement.
+The published **[v1.2.0 ML Research Edition](https://github.com/its-spark-dev/GridGuide/releases/tag/v1.2.0)** is a documentation/reproducibility milestone for completed research, separate from the **v1.1.0 stable product** and its unchanged downloads. It includes no new standalone demo package and promises no future model improvement.
 
 ## Research findings and reproducibility
 
